@@ -1,0 +1,73 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Template name="ArmorSlot" src="project://database/Assets/UI/ArmorSlot.uxml?fileID=9197481963319205126&amp;guid=ff20765e9088ec347a86b83ec5ed4a1d&amp;type=3#ArmorSlot"/>
+    <ui:Template name="FoodLabelItem" src="project://database/Assets/Resources/UI/FoodLabelItem.uxml?fileID=9197481963319205126&amp;guid=35181a257a94af345b7dc9bc7f58d3d9&amp;type=3#FoodLabelItem"/>
+    <ui:Template name="TeamListItem" src="project://database/Assets/UI/TeamListItem.uxml?fileID=9197481963319205126&amp;guid=b3e526b6b93c8c34ea76873f6afd17e9&amp;type=3#TeamListItem"/>
+    <Style src="project://database/Assets/UI/TeamManage.uss?fileID=7433441132597879392&amp;guid=8651a28ba0c61ee4dbd8198c46f3ab54&amp;type=3#TeamManage"/>
+    <Style src="project://database/Assets/UI/TeamListItem.uss?fileID=7433441132597879392&amp;guid=996160f8d7be5c34fa65c67b08d741d5&amp;type=3#TeamListItem"/>
+    <Style src="project://database/Assets/UI/ArmorSlot.uss?fileID=7433441132597879392&amp;guid=0a4d5b9a175cdc14c8e6cdda801832a7&amp;type=3#ArmorSlot"/>
+    <Style src="project://database/Assets/Resources/UI/FoodLabelItem.uss?fileID=7433441132597879392&amp;guid=ea02b1a2ecd741b4e9344260db13033a&amp;type=3#FoodLabelItem"/>
+    <ui:VisualElement class="team-manage">
+        <ui:VisualElement class="sidebar">
+            <ui:Label text="队员" class="sidebar-title"/>
+            <ui:ScrollView class="sidebar-scroll">
+                <ui:Instance template="TeamListItem" name="TeamListItem"/>
+                <ui:Instance template="TeamListItem" name="TeamListItem"/>
+            </ui:ScrollView>
+        </ui:VisualElement>
+        <ui:VisualElement class="content">
+            <ui:VisualElement class="character-info">
+                <ui:VisualElement class="title-bar">
+                    <ui:Label name="characterName" text="薯条" class="character-info-title"/>
+                    <ui:Label name="characterJob" text="战士" class="character-attr-title" style="overflow: visible; visibility: visible; flex-basis: 0%;"/>
+                </ui:VisualElement>
+                <ui:VisualElement class="character-main">
+                    <ui:VisualElement class="character-left-column">
+                        <ui:Label text="仓库" class="inv-title"/>
+                        <ui:ScrollView name="foodLabelInventory" class="food-label-inventory">
+                            <ui:Instance template="FoodLabelItem"/>
+                        </ui:ScrollView>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="character-right-column">
+                        <ui:VisualElement class="character-attr">
+                            <ui:VisualElement class="character-attr-row">
+                                <ui:Label text="行动点数" class="character-attr-title"/>
+                                <ui:Label name="attrAP" text="0" class="character-attr-value"/>
+                            </ui:VisualElement>
+                            <ui:VisualElement class="character-attr-row">
+                                <ui:Label text="生命" class="character-attr-title"/>
+                                <ui:Label name="attrHP" text="0" class="character-attr-value"/>
+                            </ui:VisualElement>
+                            <ui:VisualElement class="character-attr-row">
+                                <ui:Label text="技力" class="character-attr-title"/>
+                                <ui:Label name="attrSP" text="0" class="character-attr-value"/>
+                            </ui:VisualElement>
+                            <ui:VisualElement class="character-attr-row">
+                                <ui:Label text="攻击力" class="character-attr-title"/>
+                                <ui:Label name="attrAttack" text="0" class="character-attr-value"/>
+                            </ui:VisualElement>
+                            <ui:VisualElement class="character-attr-row">
+                                <ui:Label text="敏捷" class="character-attr-title"/>
+                                <ui:Label name="attrAgile" text="0" class="character-attr-value"/>
+                            </ui:VisualElement>
+                            <ui:VisualElement class="character-attr-row">
+                                <ui:Label text="防御力" class="character-attr-title"/>
+                                <ui:Label name="attrDefense" text="0" class="character-attr-value"/>
+                            </ui:VisualElement>
+                            <ui:VisualElement class="character-attr-row">
+                                <ui:Label text="幸运" class="character-attr-title"/>
+                                <ui:Label name="attrLuck" text="0" class="character-attr-value"/>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="armor-list">
+                            <ui:Instance template="ArmorSlot"/>
+                            <ui:Instance template="ArmorSlot"/>
+                            <ui:Instance template="ArmorSlot"/>
+                            <ui:Instance template="ArmorSlot"/>
+                        </ui:VisualElement>
+                        <ui:Button name="goToLuckyDraw" text="抽奖机 >>>" class="goToLuckyDraw"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

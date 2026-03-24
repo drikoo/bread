@@ -1,0 +1,26 @@
+
+.member-list-item {
+    width: 100%;
+    align-items:center;
+    background-color:rgba(129, 102, 102, 0.84);
+    margin-bottom:6px;
+}
+
+.member-list-item:hover {
+    background-color:rgba(109, 82, 82, 0.9);
+}
+
+.member-image {
+    width: 60px;
+    height:60px;
+    background-color:rgba(0,0,0,0);
+    /* background-color:white; */
+    margin-top:8px
+    
+}
+
+.member-name {
+    width: 10px;
+    -unity-text-align: middle-center;
+}
+

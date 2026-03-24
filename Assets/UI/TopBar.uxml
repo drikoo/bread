@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?> 
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements"
+    xmlns:uie="UnityEditor.UIElements"
+    xsi:noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd">
+    <Style src="project://database/Assets/UI/TopBar.uss" />
+    <ui:VisualElement name="TopBar">
+        <ui:VisualElement class="top-bar">
+            <ui:Button name="backBtn" text="&lt;" class="backBtn" />
+            <ui:Label class="selectLabel" text="" name="title" />
+        </ui:VisualElement>
+    </ui:VisualElement>   
+</ui:UXML>

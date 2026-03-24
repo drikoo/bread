@@ -1,0 +1,115 @@
+#mainTitle {
+    padding-top: 40px;
+    padding-bottom: 40px;
+    width: 100%;
+    height: auto;
+    align-items: center;
+    /* display:none;     */
+
+} 
+
+#team-manage{
+    display:none;
+    height: 100%;
+}
+
+#team-manage-main{
+    /* display:none; */
+    flex-grow:1;
+}
+
+#luckyMachine{
+    display:none;
+    height: 100%;
+}
+
+#stageSelect{
+    display:none;
+    height:100%;
+}
+
+
+.screen-root{
+    flex-grow: 1;
+    background-color: #FFC107;
+    align-items: center;
+    -unity-font-definition: url('project://database/Assets/UI/fusion-pixel-10px-monospaced-zh_hans.otf');
+    -unity-font-style: normal;
+}
+
+.background{
+    width: auto;
+    height: 100%;
+    aspect-ratio: 1.7777778;
+}
+
+
+/* 按钮样式 */
+.btn {
+
+    /* 移除默认边框 */
+    border-left-width: 0;
+    border-right-width: 0;
+    border-top-width: 0;
+    border-bottom-width: 0;
+    
+    
+    width: 250px;
+    height: 60px;
+    font-size: 22px;
+    background-image: url("project://database/Assets/UI/Texture/titleBtn.png");
+    background-color: rgba(0, 0, 0, 0);
+}
+
+/* 悬停状态 */
+.btn:hover {
+    -unity-background-image-tint-color: rgb(180, 180, 180);
+}
+
+.btn:disabled {
+    /* 变暗并带一点透明感 */
+    -unity-background-image-tint-color: rgb(100, 100, 100);
+    opacity: 0.6;
+    
+    /* 让文字也变灰 */
+    color: rgb(150, 150, 150);
+    
+    /* 像素字体如果看起来变糊，可以尝试强制不显示阴影 */
+    text-shadow: 0 0 0 rgba(0,0,0,0);
+}
+
+#login-button{
+   position: absolute;
+   right: 0;
+   bottom: 0;
+     width: 100px;
+    height: 35px;
+    margin-right:10px;
+    margin-bottom:10px;
+    font-size: 16px;
+
+}
+
+
+.container {
+    position: relative;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+    padding-left: 10%;
+    padding-right: 10%;
+    padding-top: 10%;
+    padding-bottom: 10%;
+    background-color: rgba(174, 174, 174, 0.4);
+    height:75%;
+}
+
+.input-field{
+    width: 420px;
+}
+
+.input-field > .unity-base-field__label{
+    -unity-text-align: middle-left;
+}
+

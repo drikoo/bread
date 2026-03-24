@@ -1,0 +1,26 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/BattleUI.uss?fileID=7433441132597879392&amp;guid=dfd2f4c0b788e764fba8d3135932871c&amp;type=3#BattleUI"/>
+    <ui:VisualElement name="battle-root" picking-mode="Ignore" class="battle-root" style="overflow: hidden;">
+        <ui:VisualElement name="battle-image-container" class="battle-image-container">
+            <ui:Image name="bottom">
+                <ui:VisualElement name="battle-thumb" class="battle-thumb">
+                    <ui:Label name="battle-thumb-name" text="示例食物"/>
+                    <ui:VisualElement name="battle-thumb-row" class="battle-thumb-row">
+                        <ui:Image name="battle-thumb-image" class="battle-thumb-image"/>
+                        <ui:VisualElement name="battle-thumb-stats" class="battle-thumb-stats">
+                            <ui:Label name="battle-thumb-hp" text="hp:0/0" class="battle-thumb-stat"/>
+                            <ui:Label name="battle-thumb-ap" text="ap:0/0" class="battle-thumb-stat"/>
+                            <ui:Label name="battle-thumb-sp" text="sp:0/0" class="battle-thumb-stat"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="bottom-actions" class="bottom-actions">
+                    <ui:Button name="move-button" text="移动" class="bottom-action-button"/>
+                    <ui:Button name="attack-button" text="攻击" class="bottom-action-button"/>
+                    <ui:Button name="skill-button" text="技能" class="bottom-action-button"/>
+                    <ui:Button name="item-button" text="道具" class="bottom-action-button"/>
+                </ui:VisualElement>
+            </ui:Image>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

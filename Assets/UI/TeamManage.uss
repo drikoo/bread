@@ -1,0 +1,126 @@
+VisualElement.team-manage {
+    flex-direction: row;
+    width: 100%;
+    height: 100%;
+    -unity-font-definition: url('project://database/Assets/UI/fusion-pixel-10px-monospaced-zh_hans.otf');
+    -unity-font-style: normal;
+}
+
+VisualElement.sidebar {
+    width: 150px;
+    flex-direction: column;
+    flex-shrink: 0;
+    background-color:rgba(17, 110, 116, 0.72); 
+}
+.inv-title{
+    width: 300px;
+    margin-left:10px;
+    background-color:rgba(72, 242, 254, 0.72);
+}
+
+Label.sidebar-title { 
+    height: 20px;
+    flex-shrink: 0;
+    -unity-text-align: middle-center; 
+    background-color:rgba(72, 242, 254, 0.72);
+}
+
+ScrollView.sidebar-scroll {
+    flex-grow: 1;
+    background-color:rgba(169, 179, 88, 0.72);
+    padding:5px;
+}
+
+Button.sidebar-button {
+    height: 30px;
+    flex-shrink: 0;
+    width:80%;
+    margin:10px;
+}
+
+VisualElement.content {
+    flex-grow: 1;
+    background-color:rgba(216, 241, 91, 0.72);
+    align-items:center;
+}
+
+VisualElement.character-info{
+    width:100%;
+    flex-grow:1;
+}
+.character-main{
+    width:100%;
+    height:100%;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.food-label-inventory{
+    background-color:rgba(98, 132, 106, 0.93);
+    width:300px;
+    height:350px;
+    margin-left:10px;
+    align-self:flex-start;
+}
+
+ScrollView.food-label-inventory > .unity-content-container{
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.armor-list{
+    background-color:black;
+    width:320px;
+    height:80px; 
+    margin:10px 10px 0 0;
+    padding:4px 2px 4px 6px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.character-right-column{
+    flex-direction: column;
+    align-items: flex-end;
+    flex-grow:1;
+}
+
+.character-left-column{
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.character-attr{
+    width:320px;
+    margin:10px 0 0 0;
+}
+
+VisualElement.character-attr-row{
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 2px 4px;
+}
+
+.character-attr-value{
+    font-size:20px;
+}
+
+VisualElement.title-bar{
+    background-color:rgba(17, 110, 116, 0.72);
+    flex-direction:column;
+    width:100%;
+    -unity-text-align: middle-right;
+}
+
+
+.character-info-title{
+    font-size:30px;
+}
+
+.goToLuckyDraw{
+    margin:10px;
+    width:150px;
+}

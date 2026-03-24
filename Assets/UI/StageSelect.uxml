@@ -1,0 +1,11 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/StageSelect.uss?fileID=7433441132597879392&amp;guid=9442a6a802f4c7745883f5312e27700b&amp;type=3#StageSelect"/>
+    <ui:VisualElement name="stageSelect">
+        <ui:VisualElement class="top-bar">
+            <ui:VisualElement class="black-section"/>
+            <ui:VisualElement class="green-section"/>
+            
+        </ui:VisualElement>
+         <ui:Button text="设置" class="btn"/>
+    </ui:VisualElement>
+</ui:UXML>

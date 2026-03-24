@@ -1,0 +1,120 @@
+VisualElement.lucky-machine {
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    position: relative;
+    background-color: rgba(236, 255, 144, 0.82);
+    /* background-image: linear-gradient(135deg, #0c1f2b 0%, #092b36 45%, #0c1f2b 100%); */
+    -unity-font-definition: url("project://database/Assets/UI/fusion-pixel-10px-monospaced-zh_hans.otf");
+    -unity-font-style: normal;
+}
+
+.machine-body {
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.reward-grid {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.reward-item {
+    position: relative;
+    width: 50px;
+    height: 50px;
+    flex-shrink: 0;
+    margin: 50px;
+    padding: 5px;
+    border-radius: 0;
+    border-top-width: 3px;
+    border-right-width: 3px;
+    border-bottom-width: 3px;
+    border-left-width: 3px;
+    border-color: rgba(123, 117, 1, 0.88);
+    -unity-background-scale-mode: scale-to-fit;
+    background-size: cover;
+    background-position: center;
+    -unity-background-image-tint-color: white;
+}
+
+.reward-item.active {
+    opacity: 1;
+    border-top-color: #f7d046;
+    border-right-color: #f7d046;
+    border-bottom-color: #f7d046;
+    border-left-color: #f7d046;
+}
+
+.reward-row {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.spin-button {
+    position: relative;
+    width: 130px;
+    height: 40px;
+    font-size: 26px;
+    color: #2c1a00;
+    background-color: #df8ce4;
+    -unity-text-align:middle-center;
+    border-width: 0px;
+
+}
+
+.spin-button:hover {
+    background-color: #ffe17c;
+}
+
+.spin-button:disabled {
+    background-color: #c7b168;
+    color: #3c2e0c;
+}
+
+.result-label {
+    font-size: 18px;
+    color: #f5f7fa;
+    -unity-text-align: middle-center;
+    padding: 8px 14px;
+    background-color: rgba(0, 0, 0, 0.35);
+    border-radius: 8px;
+}
+
+.lucky-machine .points-label {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+}
+
+.points-label {
+    display: none;
+}
+
+.reward-0 {
+    background-image: url("project://database/Assets/Texture/reward-0.png?fileID=2800000&guid=844a3e7fa6b89bc47b8143cdcf54804f&type=3#reward-0");
+}
+
+.reward-1 {
+    background-image: url("project://database/Assets/Texture/reward-1.png?fileID=2800000&guid=97a06bdcf0b073048b470c134c210d29&type=3#reward-1");
+}
+
+.reward-2 {
+    background-image: url("project://database/Assets/Texture/reward-2.png?fileID=2800000&guid=28eef1096ca63f04ebd612e6cb14982f&type=3#reward-2");
+}
+
+.reward-3 {
+    background-image: url("project://database/Assets/Texture/reward-3.png?fileID=2800000&guid=02afb04edf0fd0749a721fd3e55c202f&type=3#reward-3");
+}
+
+.reward-4 {
+    background-image: url("project://database/Assets/Texture/reward-4.png?fileID=2800000&guid=1a2434e0a43326f42b35b2660de537da&type=3#reward-4");
+}
+
+.reward-5 {
+    background-image: url("project://database/Assets/Texture/reward-5.png?fileID=2800000&guid=db7b4a9594e91e34abc49fa0267ba21b&type=3#reward-5");
+}

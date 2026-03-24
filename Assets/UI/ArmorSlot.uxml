@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:ui="UnityEngine.UIElements"
+    xmlns:uie="UnityEditor.UIElements"
+    xsi:noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd">
+
+    <ui:VisualElement class="armor-slot">
+        <ui:Image class="armor-slot-blank-image" />
+        <ui:Image class="armor-slot-image" />
+        <ui:Label class="armor-slot-name" text="特惠"/>
+        <ui:Button class="armor-slot-close" text="×" />
+    </ui:VisualElement>
+
+</ui:UXML>

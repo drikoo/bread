@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:ui="UnityEngine.UIElements"
+    xmlns:uie="UnityEditor.UIElements"
+    xsi:noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd">
+    <Style src="project://database/Assets/UI/luckyMachine.uss?fileID=7433441132597879392&amp;guid=0704be586b164bc4eba72c7f4bed95f8&amp;type=3#luckyMachine"/>
+    <ui:Template name="TopBar" src="project://database/Assets/UI/TopBar.uxml" />
+    <ui:VisualElement class="lucky-machine" name="lucky-machine">
+        <ui:Instance template="TopBar" name="topbar-lucky" />
+        
+        <ui:VisualElement class="machine-body">
+        <ui:Label name="pointsLabel" class="points-label lucky-points" text="积分：0" />
+            <ui:VisualElement class="reward-grid">
+                <ui:VisualElement class="reward-row top-row">
+                    <ui:VisualElement name="reward-0" class="reward-item reward-0" />
+                    <ui:VisualElement name="reward-1" class="reward-item reward-1" />
+                    <ui:VisualElement name="reward-2" class="reward-item reward-2" />
+                </ui:VisualElement>
+                <ui:Button name="spinButton" text="抽奖" class="spin-button" />
+                <ui:VisualElement class="reward-row bottom-row">
+                    <ui:VisualElement name="reward-3" class="reward-item reward-3" />
+                    <ui:VisualElement name="reward-4" class="reward-item reward-4" />
+                    <ui:VisualElement name="reward-5" class="reward-item reward-5" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:Label name="resultLabel" class="result-label" text="点击按钮开始抽奖" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,2 @@
+hover重构：hover类似于状态机，使用(移动/攻击/可扩展+)过滤器决定forbidden状态
+hover和UIManager的关系也需要重构

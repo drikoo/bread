@@ -1,0 +1,42 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements"
+    xmlns:uie="UnityEditor.UIElements"
+    noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style
+        src="project://database/Assets/UI/Title.uss?fileID=7433441132597879392&amp;guid=977efa6d481283e4296c8e98e0959772&amp;type=3#Title" />
+    <ui:Template name="TopBar" src="project://database/Assets/UI/TopBar.uxml" />
+    <ui:Template name="team-manage" src="project://database/Assets/UI/TeamManage.uxml" />
+    <ui:Template name="LuckyMachine" src="project://database/Assets/UI/luckyMachine.uxml" />
+    <ui:VisualElement class="screen-root">
+        <ui:VisualElement class="background"
+            style="background-image: url(&quot;project://database/Assets/Texture/background.png?fileID=2800000&amp;guid=5c5cb49c25ff36b4d9014a5c7922650d&amp;type=3#background&quot;);">
+            <ui:VisualElement name="mainTitle">
+                <ui:Button name="newGameBtn" text="开一把！" class="btn" />
+                <ui:Button name="teamManageBtn" text="队伍管理" class="btn" />
+                <ui:Button text="设置" class="btn" />
+                <ui:Button name="quitBtn" text="退出" class="btn" />
+            </ui:VisualElement>
+
+            <ui:VisualElement name="stageSelect">
+                <ui:Instance template="TopBar" name="topbar-newGame" />
+                <ui:VisualElement class="container">
+                    <ui:TextField label="用户名" name="username-field" class="input-field"
+                        placeholder-text="服务器IP..." />
+                    <ui:TextField label="密码" name="password-field" password="true"
+                        class="input-field" placeholder-text="密码..." />
+                    <ui:Button text="登录" name="login-button" class="btn" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            
+            
+             <ui:VisualElement name="team-manage">
+             <ui:Instance template="TopBar" name="topbar-team" />
+             <ui:Instance template="team-manage" name="team-manage-main"/>
+             </ui:VisualElement>
+
+             <ui:VisualElement name="luckyMachine">
+                 <ui:Instance template="LuckyMachine" name="lucky-machine-instance"/>
+             </ui:VisualElement>
+
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

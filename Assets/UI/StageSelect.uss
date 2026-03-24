@@ -1,0 +1,46 @@
+/* 顶栏容器 */
+.top-bar {
+    flex-direction: row;
+    width: 100%;
+    height: 80px;
+    background-color: rgb(0, 0, 0);
+}
+
+/* 顶栏黑色部分 */
+.black-section {
+    width: 60%;
+    background-color: rgb(0, 0, 0);
+}
+
+/* 顶栏绿色部分 */
+.green-section {
+    width: 40%;
+    background-color: rgb(191, 255, 0);
+}
+
+/* 按钮容器 */
+.button-container {
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    /* USS 不支持复杂的 calc(100vh - 80px)，建议使用 flex-grow: 1 填满剩余空间 */
+    flex-grow: 1;
+    padding-left: 10%;
+    padding-right: 10%;
+}
+
+/* 红色按钮 */
+.red-button {
+    width: 200px;
+    height: 80px;
+    background-color: rgb(245, 72, 66);
+    border-width: 0;
+    /* UI Toolkit 中通常不需要设置 cursor: pointer，除非在特定平台 */
+    transition-property: background-color;
+    transition-duration: 0.3s;
+    transition-timing-function: ease-in-out;
+}
+
+.red-button:hover {
+    background-color: rgb(217, 54, 48);
+}

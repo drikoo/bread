@@ -1,0 +1,10 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Resources/UI/FoodLabelItem.uss?fileID=7433441132597879392&amp;guid=ea02b1a2ecd741b4e9344260db13033a&amp;type=3#FoodLabelItem"/>
+    <ui:VisualElement name="foodLabelItem" class="food-label-item">
+        <ui:Image name="foodLabelIcon" class="food-label-icon"/>
+        <ui:VisualElement class="food-label-texts">
+        <ui:Label name="foodLabelName" text="标签" class="food-label-name"/>
+        <ui:Label name="foodLabelDesc" text="描述" class="food-label-desc" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

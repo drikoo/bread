@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:ui="UnityEngine.UIElements"
+    xmlns:uie="UnityEditor.UIElements"
+    xsi:noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd"
+>
+
+    <ui:VisualElement class="member-list-item">
+        <ui:Image name="team-image" class="member-image" />
+        <ui:Label name="team-name" class="member-name" text="示例"/>
+    </ui:VisualElement>
+
+</ui:UXML>

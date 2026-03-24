@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bread UI Toolkit"
+  short_description: "Unity UXML/USS help for the Bread project"
+  default_prompt: "Use $bread-uxml-uss when editing UXML/USS for the Bread Unity UI (Assets/UI, templates, TitleController hooks)."
